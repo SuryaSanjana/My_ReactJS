@@ -1,0 +1,50 @@
+<!-- emmet  -> VSCode uses emmet : it gives or generates some code -> if html:5 -> basic structure of html isc generated -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My React</title>
+ </head>
+ <body>
+    <!-- hello World pgrm using HTML -->
+    <!-- <div id="root">
+        <h1>Hello World!</h1>
+    </div> -->
+
+    <!-- USing JS  -->
+     <!-- <div id="root"></div>
+    <script>
+        const heading = document.createElement("h1");
+        heading.innerHTML = "Hello World from JS";
+        const root = document.getElementById("root");
+        root.appendChild(heading);
+    </script> -->
+
+    <!-- using React  -->
+     <div id="root">
+        <h1> Initially when page loads , this h1 tag renders. When executing line by line and
+             when App.js file gets executed line by line, once the render() executed 
+             <strong>Render replaces the elements in root div ....</strong>
+        </h1>
+        <h1>Let us see what happens when plain JS written and not the React</h1>
+     </div>
+     <!-- 1. inject react -->
+        <!-- 1st way is via CDN links-->
+        <script 
+        crossorigin 
+        src="https://unpkg.com/react@18/umd/react.development.js"
+        ></script>
+        <script
+        crossorigin
+        src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+        ></script>
+     <!-- 2. code -->
+      <!-- <script>
+        // const heading = React.createElement("h1",{},"Hello World from React");
+        // const root = ReactDOM.createRoot(document.getElementById("root"));
+        // root.render(heading);
+      </script> -->
+      <script src="app.js"></script>
+ </body>
+ </html>
